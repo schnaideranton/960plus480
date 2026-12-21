@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f3eb">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>960+480</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<main>
+<header><a href="./" aria-label="960 плюс 480">960<span>+480</span></a><button id="settings" aria-label="Настройки">⚙</button></header>
+<div class="date"><button id="previous" aria-label="Предыдущий день">‹</button><button id="today"></button><button id="next" aria-label="Следующий день">›</button></div>
+<section id="day"></section>
+<section id="summary" hidden></section>
+</main>
+<nav aria-label="Разделы"><button id="tab-day" aria-pressed="true">День</button><button id="add" aria-label="Добавить запись">+</button><button id="tab-summary" aria-pressed="false">Сводка</button></nav>
+<dialog id="entry">
+<form id="entry-form">
+<div class="dialog-head"><h2 id="entry-title">Запись</h2><button type="button" data-close aria-label="Закрыть">×</button></div>
+<label>Минуты<input name="minutes" type="number" inputmode="numeric" min="1" max="1440" required placeholder="0"></label>
+<label>Категория<select name="category"></select></label>
+<label>Занятие<input name="activity" maxlength="80" placeholder="Например, прогулка"></label>
+<details id="value"><summary>Что это дало</summary>
+<label>Потратил<input name="spent" maxlength="160" placeholder="Например, силы"></label>
+<label>Получил<input name="got" maxlength="160" placeholder="Например, отдохнул"></label>
+</details>
+<button class="primary">Сохранить</button>
+<button type="button" id="remove" hidden>Удалить запись</button>
+</form>
+</dialog>
+<dialog id="preferences">
+<form id="settings-form">
+<div class="dialog-head"><h2>Настройки</h2><button type="button" data-close aria-label="Закрыть">×</button></div>
+<label>Подъём<input name="wake" type="time" required></label>
+<label>Отбой<input name="sleep" type="time" required></label>
+<button class="primary">Сохранить</button>
+</form>
+</dialog>
+<p id="status" role="status"></p>
+</body>
+</html>
