@@ -1,4 +1,4 @@
-const cacheName = '960plus480-shell-v1';
+const cacheName = '960plus480-shell-v2';
 const shell = ['./', './index.html', './style.css', './app.js', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', event => {

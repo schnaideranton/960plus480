@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -13,32 +13,32 @@
 </head>
 <body>
 <main>
-<header><a href="./" aria-label="960 плюс 480">960<span>+480</span></a><button id="settings" aria-label="Настройки">⚙</button></header>
-<div class="date"><button id="previous" aria-label="Предыдущий день">‹</button><button id="today"></button><button id="next" aria-label="Следующий день">›</button></div>
+<header><a href="./" aria-label="960 plus 480">960<span>+480</span></a><div class="header-actions"><button id="demo">Exit demo</button><button id="settings" aria-label="Settings">⚙</button></div></header>
+<div class="date"><button id="previous" aria-label="Previous day">‹</button><button id="today"></button><button id="next" aria-label="Next day">›</button></div>
 <section id="day"></section>
 <section id="summary" hidden></section>
 </main>
-<nav aria-label="Разделы"><button id="tab-day" aria-pressed="true">День</button><button id="add" aria-label="Добавить запись">+</button><button id="tab-summary" aria-pressed="false">Сводка</button></nav>
+<nav aria-label="Navigation"><button id="tab-day" aria-pressed="true">Day</button><button id="add" aria-label="Add entry">+</button><button id="tab-summary" aria-pressed="false">Summary</button></nav>
 <dialog id="entry">
 <form id="entry-form">
-<div class="dialog-head"><h2 id="entry-title">Запись</h2><button type="button" data-close aria-label="Закрыть">×</button></div>
-<label>Минуты<input name="minutes" type="number" inputmode="numeric" min="1" max="1440" required placeholder="0"></label>
-<label>Категория<select name="category"></select></label>
-<label>Занятие<input name="activity" maxlength="80" placeholder="Например, прогулка"></label>
-<details id="value"><summary>Что это дало</summary>
-<label>Потратил<input name="spent" maxlength="160" placeholder="Например, силы"></label>
-<label>Получил<input name="got" maxlength="160" placeholder="Например, отдохнул"></label>
+<div class="dialog-head"><h2 id="entry-title">Entry</h2><button type="button" data-close aria-label="Close">×</button></div>
+<label>Minutes<input name="minutes" type="number" inputmode="numeric" min="1" max="1440" required placeholder="0"></label>
+<label>Category<select name="category"></select></label>
+<label>Activity<input name="activity" maxlength="80" placeholder="e.g. A walk"></label>
+<details id="value"><summary>Spent & gained</summary>
+<label>Spent<input name="spent" maxlength="160" placeholder="e.g. Energy"></label>
+<label>Gained<input name="got" maxlength="160" placeholder="e.g. A clear head"></label>
 </details>
-<button class="primary">Сохранить</button>
-<button type="button" id="remove" hidden>Удалить запись</button>
+<button class="primary">Save</button>
+<button type="button" id="remove" hidden>Delete entry</button>
 </form>
 </dialog>
 <dialog id="preferences">
 <form id="settings-form">
-<div class="dialog-head"><h2>Настройки</h2><button type="button" data-close aria-label="Закрыть">×</button></div>
-<label>Подъём<input name="wake" type="time" required></label>
-<label>Отбой<input name="sleep" type="time" required></label>
-<button class="primary">Сохранить</button>
+<div class="dialog-head"><h2>Settings</h2><button type="button" data-close aria-label="Close">×</button></div>
+<label>Wake up<input name="wake" type="time" required></label>
+<label>Bedtime<input name="sleep" type="time" required></label>
+<button class="primary">Save</button>
 </form>
 </dialog>
 <p id="status" role="status"></p>
